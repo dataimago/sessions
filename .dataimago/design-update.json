@@ -1,0 +1,23 @@
+{
+  "targets": [
+    {
+      "name": "library",
+      "pages": [
+        { "name": "home", "path": "/" },
+        { "name": "conference", "path": "/aime-2026" },
+        { "name": "session", "path": "/aime-2026/ai-native-profession" },
+        { "name": "search", "path": "/aime-2026/ai-native-profession/search" },
+        { "name": "ask", "path": "/aime-2026/ai-native-profession/ask" }
+      ],
+      "build": {
+        "command": "npx --yes pnpm@11.0.8 install --frozen-lockfile && npx --yes pnpm@11.0.8 build",
+        "serve": "npx --yes pnpm@11.0.8 exec next start --port 3100 --hostname 127.0.0.1",
+        "url": "http://127.0.0.1:3100",
+        "ready": "/"
+      },
+      "dark": "emulate",
+      "lightOnly": true,
+      "elements": ["body", "header", "header a", "main h1", "main h2", "main p", "main a", ".card", ".chip", ".eyebrow", ".btn", ".input", "footer", "footer code"]
+    }
+  ]
+}

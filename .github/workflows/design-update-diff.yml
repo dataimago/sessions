@@ -1,0 +1,32 @@
+# dataimago-design-update-caller: sessions
+#
+# Caller for the design-update visual comparison (dataimago-design, sub-project B),
+# copied from the reference caller. It compares this project's pages in light and
+# dark on the App's update PR for registry entry "sessions" (dataimago-design
+# .dataimago/consumers.json); the pages and the build are in
+# ./.dataimago/design-update.json.
+#
+# Every job lives in the reusable workflow, so fixes reach every project through
+# the design-update-diff/v1 tag. No branches: filter; the job-level if on
+# github.head_ref selects this entry's update branch. Post pushes the screenshots
+# to dataimago-design-update-shots/sessions and comments on the PR, hence
+# contents: write and pull-requests: write; the capture job, which runs the
+# build, is narrowed to contents: read inside the reusable workflow.
+
+name: 🎨 Design update diff
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  design-update-diff-sessions:
+    if: github.head_ref == 'dataimago/design-update/sessions'
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: dataimago/dataimago-design/.github/workflows/design-update-diff.yml@design-update-diff/v1
+    with:
+      entry-id: sessions
+      path: .
