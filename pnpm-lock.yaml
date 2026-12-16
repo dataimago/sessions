@@ -15,11 +15,11 @@ importers:
         specifier: 4.0.89
         version: 4.0.89(zod@4.5.4)
       '@dataimago/brand':
-        specifier: ^0.1.0-alpha.10
-        version: 0.1.0-alpha.10
+        specifier: ^0.1.0-alpha.13
+        version: 0.1.0-alpha.13
       '@dataimago/css':
-        specifier: ^0.1.0-alpha.58
-        version: 0.1.0-alpha.58(tailwindcss@3.4.19)
+        specifier: ^0.1.0-alpha.59
+        version: 0.1.0-alpha.59(tailwindcss@3.4.19)
       '@dataimago/tokens':
         specifier: ^0.1.0-alpha.58
         version: 0.1.0-alpha.58
@@ -177,11 +177,11 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@dataimago/brand@0.1.0-alpha.10':
-    resolution: {integrity: sha512-ZOZDllOgg+CZneI4yQPXtlJ2q9kWfMo2bE0tptz178jxqj2a24ABAQDvEptQvEpTJrJFmP+xYVJRWdBEDpy//g==}
+  '@dataimago/brand@0.1.0-alpha.13':
+    resolution: {integrity: sha512-uwg5qPeg/gfWBfJcZW+Bp88S0s/d7V/wbT/7MYy5uk4AgATodfMHjEzskB1qtSQBy3azg488znVbHRlOGFvANQ==}
 
-  '@dataimago/css@0.1.0-alpha.58':
-    resolution: {integrity: sha512-r9OjSEnMJXaL/y3pikYw3MXecmgfpPP6wm+eB/7qQpi5ZInwjyriX0J8O1LZAoTsqJBp4svyQ9Rrb/+gy1CRKg==}
+  '@dataimago/css@0.1.0-alpha.59':
+    resolution: {integrity: sha512-8f68qlqy4bf7BfT26JVOhQmcYzYNHkRgM4ovhT/pbd7KVNZGlmR+NHveztPRljg+2IuzygtXUa7W63B0iRCEcQ==}
     hasBin: true
     peerDependencies:
       tailwindcss: '>=3.0.0'
@@ -2811,9 +2811,9 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@dataimago/brand@0.1.0-alpha.10': {}
+  '@dataimago/brand@0.1.0-alpha.13': {}
 
-  '@dataimago/css@0.1.0-alpha.58(tailwindcss@3.4.19)':
+  '@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19)':
     dependencies:
       '@dataimago/tokens': 0.1.0-alpha.58
     optionalDependencies:
