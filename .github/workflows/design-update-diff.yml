@@ -7,7 +7,9 @@
 # ./.dataimago/design-update.json.
 #
 # Every job lives in the reusable workflow, so fixes reach every project through
-# the design-update-diff/v1 tag. No branches: filter; the job-level if on
+# the v1 tag of the public mirror dataimago/design-update-diff (copied from
+# dataimago-design, where it is reviewed; a public repository cannot call a
+# private one's reusable workflow). No branches: filter; the job-level if on
 # github.head_ref selects this entry's update branch. Post pushes the screenshots
 # to dataimago-design-update-shots/sessions and comments on the PR, hence
 # contents: write and pull-requests: write; the capture job, which runs the
@@ -26,7 +28,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: dataimago/dataimago-design/.github/workflows/design-update-diff.yml@design-update-diff/v1
+    uses: dataimago/design-update-diff/.github/workflows/design-update-diff.yml@v1
     with:
       entry-id: sessions
       path: .
