@@ -35,6 +35,20 @@
   .page {
     @apply mx-auto w-full max-w-3xl px-4 sm:px-6;
   }
+  /* Links on the dark header and footer: the base link and focus colours are for the light page. */
+  .chrome-link {
+    @apply no-underline focus-visible:outline-paper-50;
+  }
+  .chrome-link-text {
+    @apply text-paper-50 underline decoration-ink-300 hover:decoration-paper-50;
+  }
+  /* The mark's 480x369 canvas has empty side margins; pull them in so the ink meets the column. */
+  .monogram {
+    @apply -ml-3.5 -mr-3 block shrink-0;
+  }
+  .monogram svg {
+    @apply block h-11 w-auto;
+  }
   .eyebrow {
     @apply text-xs font-semibold uppercase tracking-[0.14em] text-stone-500;
   }
