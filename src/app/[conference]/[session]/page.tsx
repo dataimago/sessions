@@ -91,7 +91,7 @@ export default async function SessionPage({ params }: SessionPageProps) {
         </p>
         <p className="text-stone-600">
           Source: <a href={`https://github.com/${p.repository}/tree/${p.commitSha}`}>{p.repository}</a> at{' '}
-          <code className="font-mono text-xs">{p.commitSha.slice(0, 12)}</code>, published at <a href={p.site}>{p.site}</a>.
+          <code className="font-mono text-xs">{p.commitSha.slice(0, 12)}</code>, published at <a href={p.site} className="break-all">{p.site}</a>.
         </p>
       </section>
     </div>

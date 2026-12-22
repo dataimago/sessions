@@ -25,7 +25,7 @@ export function GET(request: Request) {
   return Response.json(
     {
       openapi: '3.1.0',
-      info: { title: 'dataimago session library', version: '1.0.0', description: 'Read-only access to the shared materials of conference sessions.' },
+      info: { title: 'dataimago Sessions', version: '1.0.0', description: 'Read-only access to the shared materials of conference sessions.' },
       servers: [{ url: siteOrigin(request) }],
       paths,
     },

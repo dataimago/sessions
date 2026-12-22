@@ -57,7 +57,7 @@ export function AskForm({ endpoint, documentBase }: { endpoint: string; document
           placeholder="e.g. What does Derek Briggs propose for peer review, and why?"
         />
         <div className="flex items-center justify-between">
-          <span className="text-xs text-stone-500">{question.length}/{MAX}</span>
+          <span className="text-xs text-stone-600">{question.length}/{MAX}</span>
           <button className="btn" type="submit" disabled={busy || question.trim().length < 3}>
             {busy ? 'Reading the materials…' : 'Ask'}
           </button>
@@ -96,7 +96,7 @@ export function AskForm({ endpoint, documentBase }: { endpoint: string; document
                     </a>
                   ) : null;
                 })}
-                {s.relabeled ? <span className="ml-1 text-xs text-stone-500">(no valid citation; shown as interpretation)</span> : null}
+                {s.relabeled ? <span className="ml-1 text-xs text-stone-600">(no valid citation; shown as interpretation)</span> : null}
               </p>
             ))}
           </section>
@@ -109,7 +109,7 @@ export function AskForm({ endpoint, documentBase }: { endpoint: string; document
               {answer.passages.map((p, i) => (
                 <li key={p.id}>
                   [{i + 1}] <a href={href(p)}>{p.documentTitle}</a>
-                  <span className="text-stone-500"> · {p.owner}{p.locator ? ` · ${p.locator}` : ''}</span>
+                  <span className="text-stone-600"> · {p.owner}{p.locator ? ` · ${p.locator}` : ''}</span>
                 </li>
               ))}
             </ol>

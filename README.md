@@ -1,4 +1,4 @@
-# Session library
+# Sessions
 
 `sessions.dataimago.ai/<conference-year>/<session>`: the shared, citable materials of
 conference sessions, for people (browse, search, ask with citations) and for AI agents
@@ -48,7 +48,7 @@ Commit `bundle.json` and `embeddings.json`. Builds and deploys never call a mode
 
 ## Surfaces
 
-- Pages: `/` · `/<conference>` · `/<conference>/<session>` (panel, questions, documents) ·
+- Pages: `/` · `/overview` · `/find` (every session) · `/<conference>` · `/<conference>/<session>` (panel, questions, documents) ·
   `/documents/<id>` (one anchor per passage) · `/search` · `/ask`
 - REST: `/api/v1/collections/...` (see `/api/openapi.json`, `/api/discover`)
 - MCP: `/api/mcp`, streamable HTTP, stateless, read-only. Tools: `list_collections`,

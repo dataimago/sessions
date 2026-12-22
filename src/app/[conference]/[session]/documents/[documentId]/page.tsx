@@ -49,7 +49,7 @@ export default async function DocumentPage({ params }: Props) {
           const where = formatLocator(ch.locator);
           return (
             <li key={id} id={id} className="card scroll-mt-6 target:border-stone-900 target:ring-1 target:ring-stone-900">
-              <p className="mb-2 flex flex-wrap gap-x-3 text-xs text-stone-500">
+              <p className="mb-2 flex flex-wrap gap-x-3 text-xs text-stone-600">
                 <a href={`#${id}`} className="font-mono no-underline">{id}</a>
                 {where ? <span>{where}</span> : null}
               </p>

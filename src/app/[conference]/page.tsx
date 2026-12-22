@@ -23,7 +23,7 @@ export default async function ConferencePage({ params }: Props) {
   if (!conf) notFound();
   return (
     <div className="page space-y-6">
-      <p className="eyebrow"><Link href="/">Library</Link></p>
+      <p className="eyebrow"><Link href="/">Sessions</Link></p>
       <h1 className="text-3xl font-semibold">{conf.event}</h1>
       <ul className="space-y-3">
         {conf.collections.map((c) => (

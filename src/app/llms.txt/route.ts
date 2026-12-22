@@ -5,7 +5,7 @@ import { siteOrigin } from '@/lib/site';
 export function GET(request: Request) {
   const origin = siteOrigin(request);
   const lines = [
-    '# dataimago session library',
+    '# dataimago Sessions',
     '',
     '> The shared, citable materials of conference sessions: statements, slides, briefs, bios, and the chair\'s notes, one collection per session. Read-only. Each collection is pinned to a commit of the public repository its participants chose to share.',
     '',
