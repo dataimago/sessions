@@ -22,7 +22,7 @@
     "@ai-sdk/openai": "4.0.89",
     "@dataimago/brand": "0.1.0-alpha.16",
     "@dataimago/css": "^0.1.0-alpha.59",
-    "@dataimago/hub-chrome": "0.2.0-alpha.11",
+    "@dataimago/hub-chrome": "0.2.0-alpha.12",
     "@dataimago/tokens": "^0.1.0-alpha.58",
     "@dataimago/ui": "0.1.0-alpha.61",
     "@modelcontextprotocol/sdk": "1.32.1",
