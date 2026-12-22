@@ -8,6 +8,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* The shared header stays on screen (81px), so every #link stops below it. */
+html {
+  scroll-padding-top: 5.5rem;
+}
+
 @layer base {
   html {
     @apply bg-stone-100 text-stone-900;

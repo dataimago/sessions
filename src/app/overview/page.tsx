@@ -57,7 +57,7 @@ export default function OverviewPage() {
         </p>
       </section>
 
-      <section id="agents" className="scroll-mt-28 space-y-3" aria-labelledby="agents-title">
+      <section id="agents" className="scroll-mt-6 space-y-3" aria-labelledby="agents-title">
         <h2 id="agents-title" className="text-xl font-semibold">For AI agents</h2>
         <p>An AI agent can read and search every session too:</p>
         <ul className="list-disc space-y-2 pl-5">
