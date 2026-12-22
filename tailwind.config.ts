@@ -20,7 +20,12 @@ function loadDataimagoPreset(): Config {
 
 const config: Config = {
   presets: [loadDataimagoPreset()],
-  content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'],
+  content: [
+    './src/**/*.{js,ts,jsx,tsx,mdx}',
+    // The shared header and footer carry their classes in the published build.
+    './node_modules/@dataimago/hub-chrome/dist/**/*.{js,cjs}',
+    './node_modules/@dataimago/ui/dist/**/*.{js,cjs}',
+  ],
   theme: {
     extend: {
       fontFamily: {

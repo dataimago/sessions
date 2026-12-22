@@ -9,6 +9,9 @@ import * as z from 'zod';
 export const BUNDLE_SCHEMA = 'dataimago.corpus-bundle.v1';
 export const COLLECTION_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 
+/** First path segments the site uses itself, so no conference may be called these. */
+export const RESERVED_NAMES = ['api', 'find', 'overview'];
+
 const Locator = z.object({
   page: z.number().int().optional(),
   lineStart: z.number().int().optional(),
@@ -150,6 +153,8 @@ export function formatLocator(locator: Locator): string {
  */
 export function parseBundle(raw: unknown): CorpusBundle {
   const bundle = CorpusBundleSchema.parse(raw);
+  const conference = bundle.collection.split('/')[0] ?? '';
+  if (RESERVED_NAMES.includes(conference)) throw new Error(`conference name "${conference}" is reserved for a page`);
   const docIds = new Set<string>();
   for (const d of bundle.documents) {
     if (docIds.has(d.id)) throw new Error(`duplicate document id ${d.id}`);

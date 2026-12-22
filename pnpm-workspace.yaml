@@ -1,3 +1,9 @@
 allowBuilds:
   esbuild: true
   unrs-resolver: true
+# hub-chrome declares React 18; its header and footer work on 19. Drop this when it widens
+# the range (dataimago-design wi-20261222-hub-chrome-react-19).
+peerDependencyRules:
+  allowedVersions:
+    '@dataimago/hub-chrome>react': '19'
+    '@dataimago/hub-chrome>react-dom': '19'
