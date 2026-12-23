@@ -18,17 +18,17 @@ importers:
         specifier: 0.1.0-alpha.16
         version: 0.1.0-alpha.16
       '@dataimago/css':
-        specifier: ^0.1.0-alpha.59
-        version: 0.1.0-alpha.59(tailwindcss@3.4.19)
+        specifier: ^0.1.0-alpha.60
+        version: 0.1.0-alpha.60(tailwindcss@3.4.19)
       '@dataimago/hub-chrome':
         specifier: 0.2.0-alpha.12
-        version: 0.2.0-alpha.12(@dataimago/brand@0.1.0-alpha.16)(@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.58)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(next@16.3.4(@babel/core@7.29.7)(@types/node@22.20.5)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        version: 0.2.0-alpha.12(@dataimago/brand@0.1.0-alpha.16)(@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.60)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(next@16.3.4(@babel/core@7.29.7)(@types/node@22.20.5)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@dataimago/tokens':
-        specifier: ^0.1.0-alpha.58
-        version: 0.1.0-alpha.58
+        specifier: ^0.1.0-alpha.60
+        version: 0.1.0-alpha.60
       '@dataimago/ui':
         specifier: 0.1.0-alpha.61
-        version: 0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.58)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        version: 0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.60)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@modelcontextprotocol/sdk':
         specifier: 1.32.1
         version: 1.32.1(zod@4.5.4)
@@ -186,8 +186,8 @@ packages:
   '@dataimago/brand@0.1.0-alpha.16':
     resolution: {integrity: sha512-o52tTOA1mmeRrM3A6vWCembK+SUSMkPsaf8Ut9ZbYvSxSTPI/LC5mQ3cq8Zbw0TdVHUqxtFBk5IkZXzTch9bEQ==}
 
-  '@dataimago/css@0.1.0-alpha.59':
-    resolution: {integrity: sha512-8f68qlqy4bf7BfT26JVOhQmcYzYNHkRgM4ovhT/pbd7KVNZGlmR+NHveztPRljg+2IuzygtXUa7W63B0iRCEcQ==}
+  '@dataimago/css@0.1.0-alpha.60':
+    resolution: {integrity: sha512-bUgxbu1cnybirKYCOXjrPw43fKg3hZUoW/g8wNRs1abQqKKcn0poTkgW1VYZ3ZsfwJ9jcFQSWWOqgokFARrPOA==}
     hasBin: true
     peerDependencies:
       tailwindcss: '>=3.0.0'
@@ -204,8 +204,8 @@ packages:
       react: ^18.2.0
       react-dom: ^18.2.0
 
-  '@dataimago/tokens@0.1.0-alpha.58':
-    resolution: {integrity: sha512-PC7HgGH8ZmwHG3bPoKN7XYR1tXUO3uEbRUgkFYeXLrAG4J9UsOIDOxA6pWwlZ7TBvpS2G3tfb2Ae25XD+OVOxA==}
+  '@dataimago/tokens@0.1.0-alpha.60':
+    resolution: {integrity: sha512-cjhUd2cC1n8I+54luAqbOuJGtf0gsbgtfqEkUktOBM6sKteU+WcMs9CkXF1tVrN+z+e1iW9pfU5bKg5+v+1Jqw==}
 
   '@dataimago/ui@0.1.0-alpha.61':
     resolution: {integrity: sha512-4fmD8Cm31WWgj7bDYLUbY6yGwt/kvcIhEp2YyecHgSidt4JSo/9BZxk2reonidfmjSj7Ljr5RQ2Jr5sj3Fs1Hw==}
@@ -2837,27 +2837,27 @@ snapshots:
 
   '@dataimago/brand@0.1.0-alpha.16': {}
 
-  '@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19)':
+  '@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19)':
     dependencies:
-      '@dataimago/tokens': 0.1.0-alpha.58
+      '@dataimago/tokens': 0.1.0-alpha.60
     optionalDependencies:
       tailwindcss: 3.4.19
 
-  '@dataimago/hub-chrome@0.2.0-alpha.12(@dataimago/brand@0.1.0-alpha.16)(@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.58)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(next@16.3.4(@babel/core@7.29.7)(@types/node@22.20.5)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@dataimago/hub-chrome@0.2.0-alpha.12(@dataimago/brand@0.1.0-alpha.16)(@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.60)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(next@16.3.4(@babel/core@7.29.7)(@types/node@22.20.5)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@dataimago/brand': 0.1.0-alpha.16
-      '@dataimago/ui': 0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.58)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@dataimago/ui': 0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.60)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       next: 16.3.4(@babel/core@7.29.7)(@types/node@22.20.5)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  '@dataimago/tokens@0.1.0-alpha.58': {}
+  '@dataimago/tokens@0.1.0-alpha.60': {}
 
-  '@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.59(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.58)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@dataimago/ui@0.1.0-alpha.61(@dataimago/brand@0.1.0-alpha.16)(@dataimago/css@0.1.0-alpha.60(tailwindcss@3.4.19))(@dataimago/tokens@0.1.0-alpha.60)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@dataimago/brand': 0.1.0-alpha.16
-      '@dataimago/css': 0.1.0-alpha.59(tailwindcss@3.4.19)
-      '@dataimago/tokens': 0.1.0-alpha.58
+      '@dataimago/css': 0.1.0-alpha.60(tailwindcss@3.4.19)
+      '@dataimago/tokens': 0.1.0-alpha.60
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
