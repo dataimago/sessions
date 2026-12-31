@@ -1,8 +1,17 @@
 /*
  * Tokens and the Tailwind preset come from the dataimago design system
  * (`@dataimago/css/tokens.css`, `@dataimago/css/tailwind-preset`).
+ * So do the house faces, served from this site: no build or page asks Google for a font.
+ * Each face has a `unicode-range`, so a page downloads only the scripts it shows. Add a
+ * script here when a session's documents need one.
  */
 @import '@dataimago/css/tokens.css';
+@import '@dataimago/css/fonts/latin/fonts.css';
+@import '@dataimago/css/fonts/latin-ext/fonts.css';
+@import '@dataimago/css/fonts/greek/fonts.css';
+@import '@dataimago/css/fonts/josefin/fonts.css';
+@import '@dataimago/css/fonts/math/fonts.css';
+@import '@dataimago/css/fonts/lang.css';
 
 @tailwind base;
 @tailwind components;

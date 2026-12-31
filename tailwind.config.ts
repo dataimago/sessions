@@ -26,15 +26,6 @@ const config: Config = {
     './node_modules/@dataimago/hub-chrome/dist/**/*.{js,cjs}',
     './node_modules/@dataimago/ui/dist/**/*.{js,cjs}',
   ],
-  theme: {
-    extend: {
-      fontFamily: {
-        display: ['var(--font-next-display)', 'Josefin Sans', 'sans-serif'],
-        sans: ['var(--font-next-sans)', 'Noto Sans', 'sans-serif'],
-        mono: ['var(--font-next-mono)', 'JetBrains Mono', 'monospace'],
-      },
-    },
-  },
   plugins: [],
 };
 
