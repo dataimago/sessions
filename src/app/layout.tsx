@@ -1,14 +1,9 @@
 import type { Metadata } from 'next';
-import { JetBrains_Mono, Josefin_Sans, Noto_Sans } from 'next/font/google';
 
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
 
 import './globals.css';
-
-const display = Josefin_Sans({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-next-display', display: 'swap' });
-const sans = Noto_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], style: ['normal', 'italic'], variable: '--font-next-sans', display: 'swap' });
-const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400'], variable: '--font-next-mono', display: 'swap' });
 
 export const metadata: Metadata = {
   title: { default: 'Sessions', template: '%s · Sessions' },
@@ -18,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable} ${sans.className}`}>
+    <html lang="en">
       <body className="flex min-h-screen flex-col">
         <a href="#main" className="skip-link">Skip to content</a>
         <SiteHeader />
